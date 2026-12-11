@@ -27,6 +27,8 @@ mosquito je na hisniku:
 .\mosquitto_sub.exe -h 192.168.0.139 -p 1883 -u P1P2 -P "password_je_nek_tukaj
 " -t "P1P2/R/#" -v | Tee-Object -FilePath c:\temp\mqtt_5.txt
 
+.\mosquitto_sub.exe -h 192.168.0.139 -p 1883 -u P1P2 -P "toplotna123" -t "P1P2/R/#" -v | ForEach-Object { "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss.fff') $_" } | Tee-Object -FilePath "C:\temp\mqtt_18.txt"
+
 
 za pakete z 89 00 30 je naslednja tabela: (primer: 890030010101010101B1400118142D18000000010000000000000000003E000D8181810D0C00000C2000000100110077)
 

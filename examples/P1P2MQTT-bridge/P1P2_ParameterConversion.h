@@ -6393,6 +6393,17 @@ if ((packetSrc == 0x89) && (packetDst == 0x00) && (packetType == 0x4C)) {
       HACONFIG;
       KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_45");
       VALUE_u8;
+    case 61:
+      return 0;
+    case 62:
+      SUBDEVICE("_Hisense");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Water_Flow");
+      VALUE_F_L(
+        (((uint16_t)payload[61] << 8) | payload[62]) / 1000.0f,
+        2
+      );
     default:
   UNKNOWN_BYTE;
   }
