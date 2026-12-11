@@ -6139,7 +6139,25 @@ if ((packetSrc == 0x21) && (packetDst == 0x00) && (packetType == 0x30)){
   SRC(9);
   switch(payloadIndex)
   {
-  default:
+  case 38:
+    SUBDEVICE("_Hisense");
+    CAT_SETTING;
+    HACONFIG;
+    KEY1_PUB_CONFIG_CHECK_ENTITY("OTC_Offset");
+    VALUE_s8;
+      case 37:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_210030_Index_37");
+      VALUE_u8;
+    case 39:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_210030_Index_39");
+      VALUE_u8;
+    default:
   UNKNOWN_BYTE;
   }
 }
@@ -6163,6 +6181,54 @@ if ((packetSrc == 0x89) && (packetDst == 0x00) && (packetType == 0x1E)) {
       KEY1_PUB_CONFIG_CHECK_ENTITY("Compressor_Current");
       VALUE_u8;
 
+        case 16:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89001E_Index_16");
+      VALUE_u8;
+    case 17:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89001E_Index_17");
+      VALUE_u8;
+    case 19:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89001E_Index_19");
+      VALUE_u8;
+    case 20:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89001E_Index_20");
+      VALUE_u8;
+    case 22:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89001E_Index_22");
+      VALUE_u8;
+    case 23:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89001E_Index_23");
+      VALUE_u8;
+    case 24:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89001E_Index_24");
+      VALUE_u8;
+    case 25:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89001E_Index_25");
+      VALUE_u8;
     default:
       UNKNOWN_BYTE;
   }
@@ -6183,7 +6249,151 @@ if ((packetSrc == 0x89) && (packetDst == 0x00) && (packetType == 0x4C)) {
     HACONFIG;
     KEY1_PUB_CONFIG_CHECK_ENTITY("Packet_4C_Payload_38_Raw");
     VALUE_u8;
-  default:
+      case 20:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_20");
+      VALUE_u8;
+    case 21:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_21");
+      VALUE_u8;
+    case 22:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_22");
+      VALUE_u8;
+    case 23:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_23");
+      VALUE_u8;
+    case 24:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_24");
+      VALUE_u8;
+    case 25:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_25");
+      VALUE_u8;
+    case 26:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_26");
+      VALUE_u8;
+    case 27:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_27");
+      VALUE_u8;
+    case 28:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_28");
+      VALUE_u8;
+    case 29:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_29");
+      VALUE_u8;
+    case 30:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_30");
+      VALUE_u8;
+    case 31:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_31");
+      VALUE_u8;
+    case 32:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_32");
+      VALUE_u8;
+    case 33:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_33");
+      VALUE_u8;
+    case 34:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_34");
+      VALUE_u8;
+    case 35:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_35");
+      VALUE_u8;
+    case 36:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_36");
+      VALUE_u8;
+    case 39:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_39");
+      VALUE_u8;
+    case 40:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_40");
+      VALUE_u8;
+    case 41:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_41");
+      VALUE_u8;
+    case 42:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_42");
+      VALUE_u8;
+    case 43:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_43");
+      VALUE_u8;
+    case 44:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_44");
+      VALUE_u8;
+    case 45:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_89004C_Index_45");
+      VALUE_u8;
+    default:
   UNKNOWN_BYTE;
   }
 }
@@ -6205,7 +6415,7 @@ if ((packetSrc == 0x89) && (packetDst == 0x00) && (packetType == 0x30)) {
     HACONFIG;
     HADEVICE_BINSENSOR;
     KEY1_PUB_CONFIG_CHECK_ENTITY("Heatpump_Enabled");
-    VALUE_u8;
+    VALUE_S_L((payloadByte & 0x01) != 0, 1);
     case 18:
     SUBDEVICE("_Hisense");
     CAT_MEASUREMENT;
@@ -6220,7 +6430,85 @@ if ((packetSrc == 0x89) && (packetDst == 0x00) && (packetType == 0x30)) {
     HATEMP0;
     KEY1_PUB_CONFIG_CHECK_ENTITY("Outside_Temperature");
     VALUE_s8;
-  default:
+      case 10:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_10");
+      VALUE_u8;
+    case 11:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_11");
+      VALUE_u8;
+    case 12:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_12");
+      VALUE_u8;
+    case 14:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_14");
+      VALUE_u8;
+    case 15:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_15");
+      VALUE_u8;
+    case 16:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_16");
+      VALUE_u8;
+    case 17:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_17");
+      VALUE_u8;
+    case 19:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_19");
+      VALUE_u8;
+    case 20:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_20");
+      VALUE_u8;
+    case 40:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_40");
+      VALUE_u8;
+    case 41:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_41");
+      VALUE_u8;
+    case 43:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_43");
+      VALUE_u8;
+    case 44:
+      SUBDEVICE("_Hisense_Diagnostic");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Raw_890030_Index_44");
+      VALUE_u8;
+    default:
   UNKNOWN_BYTE;
   }
 }
