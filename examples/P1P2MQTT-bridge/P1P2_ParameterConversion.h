@@ -6144,18 +6144,45 @@ if ((packetSrc == 0x21) && (packetDst == 0x00) && (packetType == 0x30)){
   }
 }
 
-if ((packetSrc == 0x89) && (packetDst == 0x00) && (packetType == 0x1E)){
+if ((packetSrc == 0x89) && (packetDst == 0x00) && (packetType == 0x1E)) {
   SRC(9);
-  switch(payloadIndex)
-  {
+
+  switch (payloadIndex) {
+
+    case 18:
+      SUBDEVICE("_Hisense");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Compressor_Frequency");
+      VALUE_u8;
+
+    case 21:
+      SUBDEVICE("_Hisense");
+      CAT_MEASUREMENT;
+      HACONFIG;
+      KEY1_PUB_CONFIG_CHECK_ENTITY("Compressor_Current");
+      VALUE_u8;
+
     default:
-    UNKNOWN_BYTE;
+      UNKNOWN_BYTE;
   }
 }
 
 if ((packetSrc == 0x89) && (packetDst == 0x00) && (packetType == 0x4C)) {
   SRC(9); 
   switch (payloadIndex) {
+    case 37:
+    SUBDEVICE("_Hisense");
+    CAT_MEASUREMENT;
+    HACONFIG;
+    KEY1_PUB_CONFIG_CHECK_ENTITY("Packet_4C_Payload_37_Raw");
+    VALUE_u8;
+    case 38:
+    SUBDEVICE("_Hisense");
+    CAT_MEASUREMENT;
+    HACONFIG;
+    KEY1_PUB_CONFIG_CHECK_ENTITY("Packet_4C_Payload_38_Raw");
+    VALUE_u8;
   default:
   UNKNOWN_BYTE;
   }

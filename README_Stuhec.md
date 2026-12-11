@@ -23,7 +23,7 @@ telnet ukazi:
 C:\WORK\P1P2MQTT_Hisense\P1P2MQTT_Hisense\examples\P1P2Monitor\platformio.ini¨->> tukaj mora biti pravi IP pri bridge_ip
 C:\WORK\P1P2MQTT_Hisense\P1P2MQTT_Hisense\examples\P1P2MQTT-bridge\platformio.ini ->> tukaj mora biti pravi IP pri upload_port
 
-
+mosquito je na hisniku:
 .\mosquitto_sub.exe -h 192.168.0.139 -p 1883 -u P1P2 -P "password_je_nek_tukaj
 " -t "P1P2/R/#" -v | Tee-Object -FilePath c:\temp\mqtt_5.txt
 
